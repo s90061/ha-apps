@@ -164,7 +164,7 @@ export const SubtitleOverlay: React.FC<SubtitleOverlayProps> = ({
           className="absolute top-6 inset-x-0 px-4 sm:px-8 flex flex-col items-center gap-1.5 text-center transition-transform duration-200 ease-cinema"
         >
           {topCues.map((cue) => (
-            <div key={cue.id} className="max-w-[92%] sm:max-w-[85%]">
+            <div key={cue.id} className="w-full max-w-[92%] sm:max-w-[85%]">
               <span className="pistream-subtitle-cue">{renderInlineNodes(cue.nodes, cue.id)}</span>
             </div>
           ))}
@@ -178,7 +178,7 @@ export const SubtitleOverlay: React.FC<SubtitleOverlayProps> = ({
           className="absolute bottom-6 inset-x-0 px-4 sm:px-8 flex flex-col items-center gap-1.5 text-center transition-transform duration-200 ease-cinema"
         >
           {bottomCues.map((cue) => (
-            <div key={cue.id} className="max-w-[92%] sm:max-w-[85%]">
+            <div key={cue.id} className="w-full max-w-[92%] sm:max-w-[85%]">
               <span className="pistream-subtitle-cue">{renderInlineNodes(cue.nodes, cue.id)}</span>
             </div>
           ))}
