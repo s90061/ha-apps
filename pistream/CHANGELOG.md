@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.12
+
+- **Fixed Multi-Line Subtitles Wrapping into an Extra Orphan Line**:
+  - Added `w-full` alongside `max-w-[92%] sm:max-w-[85%]` on top and bottom cue wrapper containers in `web/src/components/SubtitleOverlay.tsx`.
+  - Prevents `flex-col items-center` shrink-to-fit (`max-content`) sizing from under-measuring cloned horizontal padding from `box-decoration-break: clone` on multi-line inline cues (notably in Firefox/Gecko), which previously forced the trailing character of two-line subtitles onto a third line.
+
 ## 1.0.11
 
 - **Allow All Authenticated Users to Trigger Library Scan**:
